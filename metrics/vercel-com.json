@@ -5,12 +5,12 @@
   },
   "url": "https://vercel.com/",
   "finalUrl": "https://vercel.com/",
-  "scannedAt": "2026-11-28T14:09:04.940Z",
-  "durationMs": 2083,
+  "scannedAt": "2026-11-29T14:11:16.570Z",
+  "durationMs": 3997,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 89,
+    "timingMs": 144,
     "redirected": false
   },
   "robots": {

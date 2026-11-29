@@ -5,12 +5,12 @@
   },
   "url": "https://openai.com/",
   "finalUrl": "https://openai.com/",
-  "scannedAt": "2026-11-28T14:09:02.521Z",
-  "durationMs": 1285,
+  "scannedAt": "2026-11-29T14:11:13.791Z",
+  "durationMs": 1364,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 195,
+    "timingMs": 241,
     "redirected": false
   },
   "robots": {
@@ -72,10 +72,10 @@
     },
     {
       "severity": "warn",
-      "message": "Thin content — only ~172 words of visible text",
+      "message": "Thin content — only ~175 words of visible text",
       "detail": "Pages with very little extractable text give AI engines nothing to quote; they also correlate with client-rendered shells.",
       "fix": "Expand the page with substantive, answerable content — explanations, specifics, Q&A.",
-      "evidence": "172 words",
+      "evidence": "175 words",
       "ruleId": "content/thin-content"
     },
     {
