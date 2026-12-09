@@ -5,12 +5,12 @@
   },
   "url": "https://vercel.com/",
   "finalUrl": "https://vercel.com/",
-  "scannedAt": "2026-12-08T16:37:35.127Z",
-  "durationMs": 1716,
+  "scannedAt": "2026-12-09T18:54:08.124Z",
+  "durationMs": 2227,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 139,
+    "timingMs": 144,
     "redirected": false
   },
   "robots": {
@@ -50,10 +50,10 @@
     },
     {
       "severity": "warn",
-      "message": "Thin content — only ~112 words of visible text",
+      "message": "Thin content — only ~120 words of visible text",
       "detail": "Pages with very little extractable text give AI engines nothing to quote; they also correlate with client-rendered shells.",
       "fix": "Expand the page with substantive, answerable content — explanations, specifics, Q&A.",
-      "evidence": "112 words",
+      "evidence": "120 words",
       "ruleId": "content/thin-content"
     },
     {
