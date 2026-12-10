@@ -5,12 +5,12 @@
   },
   "url": "https://www.perplexity.ai/",
   "finalUrl": "https://www.perplexity.ai/",
-  "scannedAt": "2026-12-09T18:54:11.922Z",
-  "durationMs": 398,
+  "scannedAt": "2026-12-10T20:48:55.595Z",
+  "durationMs": 448,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 81,
+    "timingMs": 68,
     "redirected": false
   },
   "robots": {
