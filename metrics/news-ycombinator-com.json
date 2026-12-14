@@ -5,12 +5,12 @@
   },
   "url": "https://news.ycombinator.com/",
   "finalUrl": "https://news.ycombinator.com/",
-  "scannedAt": "2026-12-13T19:52:52.910Z",
-  "durationMs": 483,
+  "scannedAt": "2026-12-14T22:26:42.866Z",
+  "durationMs": 2830,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 116,
+    "timingMs": 1061,
     "redirected": false
   },
   "robots": {
@@ -108,7 +108,7 @@
     },
     {
       "severity": "info",
-      "message": "Few concrete data points found (0 numeric stats)",
+      "message": "Few concrete data points found (2 numeric stats)",
       "detail": "Percentages, growth figures and quantities give AI engines precise, attributable claims to quote.",
       "fix": "Add verifiable numbers — percentages, counts, benchmarks — near the claims they support.",
       "ruleId": "content/no-data-points"
@@ -134,6 +134,14 @@
       "detail": "A 1–2 sentence description gives answer engines a clean, pre-written summary of the page.",
       "fix": "Write a meta[name=description] of ~50–160 characters summarizing the page.",
       "ruleId": "technical/meta-description"
+    },
+    {
+      "severity": "info",
+      "message": "Response could be faster — 1061ms",
+      "detail": "Sub-second responses let crawlers cover more of your site per visit.",
+      "fix": "Consider caching/CDN improvements to get under ~800ms.",
+      "evidence": "1061ms",
+      "ruleId": "technical/slow-response"
     }
   ],
   "score": 90,
@@ -250,10 +258,10 @@
       ]
     },
     "technical": {
-      "score": 90,
+      "score": 88,
       "errors": 0,
       "warnings": 1,
-      "infos": 2,
+      "infos": 3,
       "rulesRun": [
         "technical/page-unreachable",
         "technical/http-error",
@@ -272,7 +280,6 @@
         "technical/http-error",
         "technical/client-rendered",
         "technical/title-missing",
-        "technical/slow-response",
         "technical/redirect",
         "technical/https",
         "technical/sitemap-quality"
