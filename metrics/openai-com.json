@@ -5,12 +5,12 @@
   },
   "url": "https://openai.com/",
   "finalUrl": "https://openai.com/",
-  "scannedAt": "2026-12-24T12:22:32.245Z",
-  "durationMs": 1465,
+  "scannedAt": "2026-12-25T12:08:32.743Z",
+  "durationMs": 1352,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 200,
+    "timingMs": 244,
     "redirected": false
   },
   "robots": {

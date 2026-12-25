@@ -5,12 +5,12 @@
   },
   "url": "https://news.ycombinator.com/",
   "finalUrl": "https://news.ycombinator.com/",
-  "scannedAt": "2026-12-24T12:22:37.921Z",
-  "durationMs": 649,
+  "scannedAt": "2026-12-25T12:08:37.975Z",
+  "durationMs": 557,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 222,
+    "timingMs": 191,
     "redirected": false
   },
   "robots": {
